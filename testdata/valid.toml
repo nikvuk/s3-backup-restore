@@ -1,0 +1,9 @@
+[s3]
+endpoint    = "https://s3.example.com"
+bucket      = "test-bucket"
+region      = "us-east-1"
+backup_name = "testbackup"
+
+[credentials]
+access_key = "test-access-key"
+secret_key = "test-secret-key"

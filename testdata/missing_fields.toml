@@ -1,0 +1,9 @@
+[s3]
+endpoint = "https://s3.example.com"
+# bucket is missing
+region   = "us-east-1"
+# backup_name is missing
+
+[credentials]
+access_key = "test-access-key"
+# secret_key is missing
